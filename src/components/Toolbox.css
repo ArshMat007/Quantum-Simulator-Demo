@@ -1,0 +1,11 @@
+.gate-btn {
+margin: 8px;
+padding: 12px 16px;
+border: 2px solid #007bff;
+border-radius: 6px;
+background-color: #ffffff;
+color: #007bff;
+font-weight: bold;
+cursor: grab;
+transition: background-color 0.3s, color 0.3s;
+}

@@ -1,0 +1,97 @@
+/* Root layout */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Circuit & Toolbox remain centered */
+.controls,
+.todos,
+.CircuitGrid {
+  margin-bottom: 20px;
+}
+
+/*  Bottom-left results panel slightly above edge */
+.simulation-section {
+  position: fixed;
+  bottom: 60px;
+  left: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 15px 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.15);
+  max-width: 700px; /* increased width */
+  min-width: 550px;
+}
+
+/* ✅ Compact horizontal results layout */
+.simulation-section .results-panel {
+  text-align: left;
+  font-family: monospace;
+  font-size: 14px;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  max-width: 600px;
+  color: #222;
+  background: #f8faff;
+  border-radius: 8px;
+  padding: 10px 14px;
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+.simulation-section .results-panel ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 10px;
+}
+
+.simulation-section .results-panel li {
+  background: #eef5ff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* ✅ Button style */
+.run-btn {
+  padding: 10px 16px;
+  font-size: 14px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.run-btn:hover {
+  background-color: #0056b3;
+}
+
+.results-panel {
+  width: 350px;
+  max-height: 250px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fafafa;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}

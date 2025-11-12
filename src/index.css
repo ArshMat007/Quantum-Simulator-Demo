@@ -1,0 +1,138 @@
+:root {
+  --gutter: 16px;
+  --toolbox-h: 100px;
+  --bg: #ffffff;
+  --muted: #596377;
+  --accent: #111827;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: var(--accent);
+}
+
+.app-root {
+  display: flex;
+  flex-direction: column; /* keep top–middle–bottom layout */
+  height: 100%;
+  gap: var(--gutter);
+  padding: var(--gutter);
+  align-items: stretch;
+}
+
+/* make every section take full width */
+.toolbox,
+.circuit-area {
+  width: 100%; /* ensures full width across the page */
+  max-width: none;
+  margin: 0;
+}
+
+/* toolbox (top & bottom) */
+.toolbox {
+  height: 150px;
+  border-radius: 8px;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.toolbox-inner {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* circuit area fills remaining space */
+.circuit-area {
+  flex: 1 1 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circuit-inner {
+  width: 100%;
+  max-width: 100%; /* changed to fill full width */
+  height: 100%;
+  border-radius: 10px;
+  border: 1px dashed #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #ffffff, #fbfbfd);
+}
+
+.canvas-placeholder {
+  color: var(--muted);
+  font-size: 16px;
+  padding: 18px;
+  text-align: center;
+}
+
+
+/* Default from here down ↓*/
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}

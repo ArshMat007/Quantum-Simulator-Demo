@@ -1,0 +1,44 @@
+.circuit-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px;
+}
+
+.wire-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.wire-cell {
+  width: 80px;
+  height: 80px;
+  border: 2px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8f8f8;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.wire-cell:hover {
+  background-color: #e0e0e0;
+}
+ 
+.gate-text {
+  font-size: 18px;
+  font-weight: bold;
+.cx-line {
+  position: absolute;
+  width: 2px;
+  height: calc(100% + 10px); /* Span full height plus gap */
+  background-color: black;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 0;
+  z-index: 1;
+}
+}
